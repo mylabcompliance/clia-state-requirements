@@ -2,11 +2,11 @@
 "url": "https://www.hhs.nd.gov/health/health-facilities-unit/clia-laboratories",
 "lines": [
 "CLIA Laboratories | Health and Human Services North Dakota",
-"Laboratories in North Dakota are certified as meeting the requirements of the Clinical Laboratory Improvement Amendments, CLIA, of 1988. Certification in the CLIA program allows for Medicare and Medicaid reimbursement for lab services in the nearly 900 entities in the state of North Dakota that do some type of lab test.",
+"Laboratories in North Dakota are certified as meeting the requirements of the Clinical Laboratory Improvement Amendments (CLIA) of 1988. Certification in the CLIA program allows for Medicare and Medicaid reimbursement for lab services in the nearly 900 entities in the state of North Dakota that do some type of lab test.",
 "Search all Laboratory Demographics",
 "Rural Health Information Hub",
-"The Rural Health Information Hub is the nation's rural health information source. The website offers an online library, coverage of rural issues, state guides, toolkits, program models, and more. Rural Health Information Hub provides customized assistance by phone or email and is funded by the Federal Office of Rural Health Policy. More information is available on the Rural Health Information Hub website.",
-"Clinical Laboratory Improvement Amendments Information",
+"The Rural Health Information Hub is the nation's rural health information source. The website offers an online library, coverage of rural issues, state guides, toolkits, program models and more. The Rural Health Information Hub provides customized assistance by phone or email and is funded by the Federal Office of Rural Health Policy. More information is available on the Rural Health Information Hub website.",
+"Clinical laboratory improvement amendments information",
 "CLIA Application for Certification Form CMS-116",
 "CLIA Laboratory Schedules and Fees",
 "CLIA Approved Proficiency Testing Programs",
@@ -19,7 +19,7 @@
 "Appendix C - Survey Procedures and Interpretive Guidelines for Laboratories and Laboratory Services",
 "CLIA information for Out of State Laboratories",
 "Good Laboratory Practice for Certificate of Waiver laboratories",
-"Additional CLIA Resources",
+"Additional CLIA resources",
 "North Dakota Department of Health and Human Services (NDHHS), Disease Control and Forensic Pathology Section Electronic Reporting",
 "Search for CLIA Laboratory Survey Results",
 "Health Facilities - CLIA Bits Newsletter",
@@ -28,10 +28,6 @@
 "Contact Health Facilities"
 ],
 "docs": [
-{
-"url": "https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms116.pdf",
-"title": "CLIA Application for Certification Form CMS-116"
-},
 {
 "url": "https://www.cms.gov/Regulations-and-Guidance/Legislation/CLIA/downloads/ptlist.pdf",
 "title": "CLIA Approved Proficiency Testing Programs"
