@@ -1,8 +1,6 @@
 {
- "changedToday": [
-  "newyork"
- ],
- "generated": "2026-12-16T05:03:37Z",
+ "changedToday": [],
+ "generated": "2026-12-16T20:17:10Z",
  "sources": {
   "alabama:agency": {
    "baseline": "2026-11-25",
@@ -58,7 +56,7 @@
    "changes": [],
    "label": "California rule or guidance source",
    "lastChecked": "2026-12-16",
-   "lastStatus": "error: The read operation timed out",
+   "lastStatus": "error: HTTP Error 404: Not Found",
    "manualCheck": true,
    "name": "California",
    "state": "california",
@@ -69,8 +67,7 @@
    "changes": [],
    "label": "Colorado lab regulator",
    "lastChecked": "2026-12-16",
-   "lastStatus": "error: The read operation timed out",
-   "manualCheck": true,
+   "lastStatus": 200,
    "name": "Colorado",
    "state": "colorado",
    "url": "https://cdphe.colorado.gov/clia-clinical-laboratory-improvement-amendments"
@@ -750,7 +747,8 @@
    "label": "North Dakota lab regulator",
    "lastChanged": "2026-12-04",
    "lastChecked": "2026-12-16",
-   "lastStatus": 200,
+   "lastStatus": "error: HTTP Error 403: Forbidden",
+   "manualCheck": true,
    "name": "North Dakota",
    "state": "northdakota",
    "url": "https://www.hhs.nd.gov/health/health-facilities-unit/clia-laboratories"
@@ -830,7 +828,7 @@
    "changes": [],
    "label": "Tennessee lab regulator",
    "lastChecked": "2026-12-16",
-   "lastStatus": "error: HTTP Error 403: Forbidden",
+   "lastStatus": "error: <urlopen error [Errno 104] Connection reset by peer>",
    "manualCheck": true,
    "name": "Tennessee",
    "state": "tennessee",
